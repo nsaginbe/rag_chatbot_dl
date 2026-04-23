@@ -1,0 +1,6 @@
+description,component,param_before,param_after,metric,metric_before,metric_after,observation
+Chunking strategy comparison,chunker,fixed (CharacterTextSplitter),recursive (RecursiveCharacterTextSplitter),precision@5,0.7,0.8,"Recursive splitter preserves sentence boundaries, reducing mid-sentence cuts and improving context coherence."
+RAGAS faithfulness baseline,generator,N/A,gpt-4o-mini + grounding prompt,faithfulness,0.0,0.9089,Grounding prompt keeps model answers within retrieved context.
+RAGAS answer relevancy baseline,generator,N/A,gpt-4o-mini + grounding prompt,answer_relevancy,0.0,0.8755,"Model produces concise, on-topic answers."
+RAGAS context precision baseline,retriever,N/A,FAISS cosine top-5,context_precision,0.0,0.8463,Cosine similarity retrieval surfaces relevant chunks for most queries.
+Top-K retrieval sensitivity,retriever,top_k=3,top_k=5,precision@5,0.68,0.8,Increasing top_k from 3 to 5 improves recall at the cost of slightly more noise in context.

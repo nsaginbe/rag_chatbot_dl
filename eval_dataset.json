@@ -1,0 +1,152 @@
+[
+  {
+    "question": "What is the title of the paper and who are the authors?",
+    "ground_truth_answer": "The paper is titled 'Attention Is All You Need' and was authored by Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What architecture does the Transformer replace, and what does it rely on instead?",
+    "ground_truth_answer": "The Transformer replaces recurrent and convolutional neural networks and relies entirely on attention mechanisms to draw global dependencies between input and output.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What BLEU score did the Transformer (big) achieve on the WMT 2014 English-to-German translation task?",
+    "ground_truth_answer": "The Transformer (big) achieved a BLEU score of 28.4 on the WMT 2014 English-to-German translation task.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "How many encoder layers does the Transformer use, and what are the two sub-layers in each encoder layer?",
+    "ground_truth_answer": "The encoder is composed of a stack of N=6 identical layers. Each layer has two sub-layers: a multi-head self-attention mechanism and a position-wise fully connected feed-forward network.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What is Scaled Dot-Product Attention and why is the scaling factor used?",
+    "ground_truth_answer": "Scaled Dot-Product Attention computes the dot products of queries with all keys, divides by the square root of dk, and applies softmax to get value weights. The scaling is used because large dk values cause dot products to grow large, pushing softmax into regions of extremely small gradients.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "How many attention heads does the Transformer use and what is the dimension of each head?",
+    "ground_truth_answer": "The Transformer uses h=8 parallel attention heads. For each head, dk = dv = dmodel/h = 64.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What positional encoding method is used in the Transformer and why was it chosen over learned embeddings?",
+    "ground_truth_answer": "Sine and cosine functions of different frequencies are used for positional encoding. It was chosen because it may allow the model to extrapolate to sequence lengths longer than those encountered during training, and it produced nearly identical results to learned positional embeddings.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What optimizer was used to train the Transformer and what were its hyperparameters?",
+    "ground_truth_answer": "The Adam optimizer was used with β1=0.9, β2=0.98, and ε=10^-9. The learning rate was varied with a warmup of 4000 steps, increasing linearly then decreasing proportionally to the inverse square root of the step number.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What hardware was used to train the Transformer and how long did training take for the base model?",
+    "ground_truth_answer": "Training was done on one machine with 8 NVIDIA P100 GPUs. The base models were trained for 100,000 steps or 12 hours.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What are the three types of regularization used during Transformer training?",
+    "ground_truth_answer": "The three types of regularization are residual dropout (Pdrop=0.1 for base model), label smoothing (εls=0.1), and dropout applied to the sums of embeddings and positional encodings.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "How does the decoder differ from the encoder in the Transformer architecture?",
+    "ground_truth_answer": "The decoder has an additional third sub-layer that performs multi-head attention over the encoder output. It also modifies self-attention with masking to prevent positions from attending to future positions, preserving the auto-regressive property.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What is the complexity per layer for self-attention compared to recurrent layers?",
+    "ground_truth_answer": "Self-attention has complexity O(n² · d) per layer with O(1) sequential operations, while recurrent layers have complexity O(n · d²) with O(n) sequential operations.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What training dataset was used for English-to-German translation and how large is it?",
+    "ground_truth_answer": "The WMT 2014 English-German dataset was used, consisting of about 4.5 million sentence pairs encoded using byte-pair encoding with a shared vocabulary of about 37,000 tokens.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What is the dmodel dimension used throughout the Transformer and what is the inner-layer dimension of the feed-forward network?",
+    "ground_truth_answer": "The model dimension dmodel is 512. The inner-layer of the position-wise feed-forward network has dimensionality dff=2048.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "What BLEU score did the Transformer (big) achieve on the English-to-French task and how does the training cost compare to the previous state-of-the-art?",
+    "ground_truth_answer": "The Transformer (big) achieved 41.0 BLEU on English-to-French, outperforming all previously published single models at less than 1/4 the training cost of the previous state-of-the-art model.",
+    "ground_truth_source": "NIPS-2017-attention-is-all-you-need-Paper.docx"
+  },
+  {
+    "question": "Where does Nurgisa Saginbek currently study and what is their GPA?",
+    "ground_truth_answer": "Nurgisa Saginbek studies at SDU University in Almaty, Kazakhstan, pursuing a Bachelor of Science in Information Systems with a GPA of 3.83.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What is Nurgisa's current job title and company?",
+    "ground_truth_answer": "Nurgisa is currently a Junior AI Engineer at MoonAI in Almaty, Kazakhstan, starting August 2025.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What did Nurgisa build at MoonAI?",
+    "ground_truth_answer": "Nurgisa developed an AI-driven sales-training platform using ElevenLabs with adaptive difficulty levels, persona-based dialogues, and real-time orchestration in Python via WebSocket. They also integrated the Google Sheets API into an Agentic RAG workflow and established end-to-end LLM observability using Langfuse.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "How did Nurgisa get into the nFactorial Incubator?",
+    "ground_truth_answer": "Nurgisa earned a full Chevron scholarship after placing in the top 4% of 2,000+ applicants for the competitive 10-week incubator.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What RAG and LLM work did Nurgisa do at nFactorial Incubator?",
+    "ground_truth_answer": "Nurgisa designed and shipped a production-grade LLM application stack using LangChain, RAG pipelines, and multi-agent orchestration for retrieval and summarization workflows, and implemented prompt-level caching with Redis and dynamic context selection, decreasing response latency by 35%.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What was Nurgisa's role at on.ai and what did they accomplish there?",
+    "ground_truth_answer": "Nurgisa was an AI Solutions Engineer at on.ai from April to May 2025. They conducted discovery with 20+ client teams, built structured prompt systems reducing hallucinations across 80%+ of client cases, developed backend integrations in Python with Pydantic, and deployed WhatsApp automation via Whapi API.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What is the Alternity project and what technologies does it use?",
+    "ground_truth_answer": "Alternity is a platform for celebrity look-alike matching and personality exploration built with React + Vite, FastAPI, FAISS, Facenet, Docker, and Celery. It reached 500+ monthly active users and 3,000+ visitors, using Facenet for embeddings and FAISS for vector search over 40k+ faces with sub-200ms latency.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What does the PointRate project do and what APIs does it use?",
+    "ground_truth_answer": "PointRate is a RESTful location-scoring engine for evaluating city areas using metrics like education access, transport quality, and air pollution. It uses the 2GIS Geocoder, Places API, and IQAir API to process 400+ locations, built with Spring Boot and PostgreSQL.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What programming languages does Nurgisa know?",
+    "ground_truth_answer": "Nurgisa knows Python, Java, C++, SQL, Bash, and JavaScript.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What AI/ML tools and frameworks does Nurgisa have experience with?",
+    "ground_truth_answer": "Nurgisa has experience with LangChain, RAG, LLMs (Anthropic, Gemini, DeepSeek, YandexGPT), ElevenLabs, Facenet, and FAISS.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What caching improvement did Nurgisa implement at MoonAI and what was the result?",
+    "ground_truth_answer": "Nurgisa implemented a two-tier caching layer using pickle and S3, improving response latency by 40–70 ms.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What competitive programming achievements does Nurgisa have?",
+    "ground_truth_answer": "Nurgisa was a Finalist in the Republican Olympiad in Competitive Programming (2022), a Finalist in the International Zhautykov Olympiad (2023), and a Semi-finalist in ICPC (2025).",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What is the Mapachu project and what inspired its mechanics?",
+    "ground_truth_answer": "Mapachu is an interactive exploration game powered by LLM-generated clues, blending mechanics inspired by Pokémon and GeoGuessr. It uses React, Spring Boot, PostgreSQL, Leaflet, and OpenRouter for dynamic hint generation and real-time map interactions.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What observability tool did Nurgisa use at MoonAI and what was the outcome?",
+    "ground_truth_answer": "Nurgisa established end-to-end LLM observability using Langfuse, which reduced production hallucinations and error cases by 10–15%.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  },
+  {
+    "question": "What databases and DevOps tools is Nurgisa experienced with?",
+    "ground_truth_answer": "Nurgisa is experienced with PostgreSQL, MySQL, Redis, MongoDB, and S3 for databases, and Docker, Docker Compose, GitHub Actions, Celery, Nginx, Flyway, Postman, Maven, Power BI, and Tableau for DevOps and tools.",
+    "ground_truth_source": "cv_nurgisa.pdf"
+  }
+]
